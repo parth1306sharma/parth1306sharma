@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Parth Sharma</h1>
-<h3 align="center">i live, sometimes.</h3>
+<h3 align="center">i live, mostly.</h3>
 
 - 📫 How to reach me **parth1306sharma@gmail.com**
 
